@@ -1,3 +1,3 @@
 // ===== CHI SUA 1 DONG DUY NHAT O DUOI =====
 // Dan link webapp Apps Script cua anh vao giua hai dau ngoac kep, thay cho chu DAN_LINK...
-var LINK_WEBAPP = "DAN_LINK_WEBAPP_CUA_ANH_VAO_DAY";
+var LINK_WEBAPP = "https://script.google.com/macros/s/AKfycbx4q7MzIcC71vPqaePXPIIe5hSg-TbQoGGVKlyZH2wqKbMk8LGOcHqBa_0lcvU_AL9EMA/exec";
