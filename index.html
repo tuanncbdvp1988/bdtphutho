@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>BĐT Phú Thọ</title>
+<meta name="apple-mobile-web-app-title" content="BĐT Phú Thọ">
+<meta name="application-name" content="BĐT Phú Thọ">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="theme-color" content="#ffc72c">
+<link rel="apple-touch-icon" sizes="180x180" href="icon-180.png">
+<link rel="icon" type="image/png" sizes="512x512" href="icon-512.png">
+<link rel="manifest" href="manifest.json">
+<script src="link.js"></script>
+<script>
+if (typeof LINK_WEBAPP !== "undefined" && LINK_WEBAPP.indexOf("http") === 0) { location.replace(LINK_WEBAPP); }
+</script>
+<style>body{font-family:Arial,sans-serif;text-align:center;padding:40px 20px;color:#3d2e00;background:#fff7d6}img{width:140px;border-radius:30px}a{color:#8a5a00;font-weight:bold}</style>
+</head>
+<body>
+<img src="icon-512.png" alt="BĐT Phú Thọ">
+<h1>BĐT Phú Thọ</h1>
+<p>Đang mở webapp thoái thu BHXH, BHYT...</p>
+<p>Nếu chưa tự chuyển, <a id="mo" href="#">bấm vào đây</a>.</p>
+<script>document.getElementById("mo").href = LINK_WEBAPP;</script>
+</body>
+</html>

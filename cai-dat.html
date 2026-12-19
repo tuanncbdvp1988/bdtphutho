@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>BĐT Phú Thọ</title>
+<meta name="apple-mobile-web-app-title" content="BĐT Phú Thọ">
+<meta name="application-name" content="BĐT Phú Thọ">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="theme-color" content="#ffc72c">
+<link rel="apple-touch-icon" sizes="180x180" href="icon-180.png">
+<link rel="icon" type="image/png" sizes="512x512" href="icon-512.png">
+<link rel="manifest" href="manifest.json">
+<script src="link.js"></script>
+<script>
+var moTuManHinhChinh = (window.matchMedia && window.matchMedia("(display-mode: standalone)").matches) || window.navigator.standalone === true;
+if (moTuManHinhChinh && typeof LINK_WEBAPP !== "undefined" && LINK_WEBAPP.indexOf("http") === 0) { location.replace(LINK_WEBAPP); }
+if ("serviceWorker" in navigator) { navigator.serviceWorker.register("sw.js").catch(function(){}); }
+</script>
+<style>
+*{box-sizing:border-box}body{font-family:Arial,sans-serif;text-align:center;margin:0;padding:36px 18px 28px;color:#3d2e00;background:linear-gradient(#fff3cf,#fffdf5);min-height:100vh}
+img{width:150px;height:150px;border-radius:34px;box-shadow:0 10px 28px rgba(120,80,0,.28)}
+h1{margin:16px 0 4px;font-size:30px}p{margin:6px 0;color:#6b5600;line-height:1.55}
+.btn{display:block;max-width:420px;margin:22px auto 8px;padding:16px;border-radius:14px;background:#ffc72c;color:#3d2e00;font-size:18px;font-weight:bold;text-decoration:none;box-shadow:0 6px 16px rgba(120,80,0,.25)}
+.box{max-width:420px;margin:18px auto 0;background:#fff;border:1.5px solid #f0dfae;border-radius:14px;padding:14px 16px;text-align:left;font-size:15px;line-height:1.65}
+.box b{color:#8a5a00}
+</style>
+</head>
+<body>
+<img src="icon-512.png" alt="BĐT Phú Thọ">
+<h1>BĐT Phú Thọ</h1>
+<p>Thoái thu BHXH, BHYT qua ATM</p>
+<a class="btn" id="mo" href="#">MỞ WEBAPP</a>
+<div class="box">
+<b>Thêm icon ra màn hình chính:</b><br>
+• Android (Chrome): bấm dấu <b>⋮</b> góc trên bên phải, chọn <b>Thêm vào Màn hình chính</b> hoặc <b>Cài đặt ứng dụng</b>, rồi bấm <b>Thêm</b>.<br>
+• iPhone (Safari): bấm nút <b>Chia sẻ</b> ở thanh dưới, kéo xuống chọn <b>Thêm vào MH chính</b>, rồi bấm <b>Thêm</b>.<br>
+Tên hiện sẵn là <b>BĐT Phú Thọ</b>, giữ nguyên, không sửa.
+</div>
+<script>document.getElementById("mo").href = LINK_WEBAPP;</script>
+</body>
+</html>

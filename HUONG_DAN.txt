@@ -1,0 +1,6 @@
+HUONG DAN ICON "BDT PHU THO" - BAN DAY DU NAM TRONG TIN NHAN HUONG DAN
+Cac file can tai len GitHub: index.html, cai-dat.html, link.js, manifest.json, sw.js,
+icon-180.png, icon-192.png, icon-512.png (8 file).
+Chi sua 1 dong trong link.js: dan link webapp Apps Script vao giua hai dau ngoac kep.
+Link cho nguoi dan / ma QR: https://TEN_GITHUB.github.io/bdtphutho/
+Link de them icon ra man hinh chinh: https://TEN_GITHUB.github.io/bdtphutho/cai-dat.html
